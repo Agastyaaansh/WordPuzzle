@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.wordpuzzle.game.app-debug-60:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.wordpuzzle.game.app-main-62:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.wordpuzzle.game.app-debug-60:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.wordpuzzle.game.app-main-62:/drawable/ic_launcher_background.xml"
+    }
+]

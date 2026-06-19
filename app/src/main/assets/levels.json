@@ -1,0 +1,144 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "difficulty": "EASY",
+      "letters": ["C", "A", "T"],
+      "words": ["CAT", "AT", "ACT"],
+      "bonusWords": ["TAC"]
+    },
+    {
+      "id": 2,
+      "difficulty": "EASY",
+      "letters": ["D", "O", "G"],
+      "words": ["DOG", "GO", "GOD"],
+      "bonusWords": ["OD"]
+    },
+    {
+      "id": 3,
+      "difficulty": "EASY",
+      "letters": ["S", "U", "N"],
+      "words": ["SUN", "NUS", "UN"],
+      "bonusWords": ["NUS"]
+    },
+    {
+      "id": 4,
+      "difficulty": "EASY",
+      "letters": ["H", "E", "N"],
+      "words": ["HEN", "HE", "EN"],
+      "bonusWords": ["NEH"]
+    },
+    {
+      "id": 5,
+      "difficulty": "EASY",
+      "letters": ["B", "A", "T"],
+      "words": ["BAT", "TAB", "AT"],
+      "bonusWords": ["TAB"]
+    },
+    {
+      "id": 6,
+      "difficulty": "MEDIUM",
+      "letters": ["S", "T", "A", "R"],
+      "words": ["STAR", "RATS", "ARTS", "TARS", "ART", "RAT", "TAR"],
+      "bonusWords": ["RAS", "SAT"]
+    },
+    {
+      "id": 7,
+      "difficulty": "MEDIUM",
+      "letters": ["P", "L", "A", "Y"],
+      "words": ["PLAY", "YAPS", "LAY", "PAY", "LAP", "PAL"],
+      "bonusWords": ["YAP", "ALP"]
+    },
+    {
+      "id": 8,
+      "difficulty": "MEDIUM",
+      "letters": ["C", "O", "R", "E"],
+      "words": ["CORE", "CERO", "ORE", "ROE", "ORC"],
+      "bonusWords": ["REC", "ECO"]
+    },
+    {
+      "id": 9,
+      "difficulty": "MEDIUM",
+      "letters": ["B", "L", "U", "E"],
+      "words": ["BLUE", "LUBE", "LUE", "BEL"],
+      "bonusWords": ["ELB"]
+    },
+    {
+      "id": 10,
+      "difficulty": "MEDIUM",
+      "letters": ["F", "I", "S", "H"],
+      "words": ["FISH", "HIS", "FIS", "SHI"],
+      "bonusWords": ["HIF"]
+    },
+    {
+      "id": 11,
+      "difficulty": "HARD",
+      "letters": ["G", "R", "A", "P", "E"],
+      "words": ["GRAPE", "REAP", "GEAR", "PAGE", "PARE", "PEAR", "RAPE", "GAPE", "PEA", "APE", "ARE", "EAR", "ERA", "GAP", "PAR", "PEG", "RAP"],
+      "bonusWords": ["REAP", "GAPE", "PARGE"]
+    },
+    {
+      "id": 12,
+      "difficulty": "HARD",
+      "letters": ["S", "T", "O", "N", "E"],
+      "words": ["STONE", "NOTES", "TONES", "ONSET", "NOTE", "NOSE", "TONE", "TENS", "ONES", "NET", "SET", "TEN", "TON", "SON", "ONE", "NOT", "OES"],
+      "bonusWords": ["SNOT", "TONS"]
+    },
+    {
+      "id": 13,
+      "difficulty": "HARD",
+      "letters": ["C", "L", "O", "U", "D"],
+      "words": ["CLOUD", "COULD", "LOUD", "COLD", "CLOD", "OUD", "DUO", "COD", "CUD", "OLD", "OD"],
+      "bonusWords": ["DOUL", "OCUL"]
+    },
+    {
+      "id": 14,
+      "difficulty": "HARD",
+      "letters": ["B", "R", "E", "A", "D"],
+      "words": ["BREAD", "BARED", "BEARD", "DEBAR", "READ", "BEAD", "BARE", "BEAR", "DARE", "DEAR", "BRAD", "BAD", "BAR", "BED", "RED", "ARD"],
+      "bonusWords": ["REDB", "ARBED"]
+    },
+    {
+      "id": 15,
+      "difficulty": "HARD",
+      "letters": ["F", "L", "O", "W", "E", "R"],
+      "words": ["FLOWER", "FOWLER", "LOWER", "ROWEL", "FLOE", "LORE", "LOWE", "ROWE", "WORE", "FLEW", "FLOW", "FOWL", "WOLF", "FORE", "FROE", "FLO", "FOR", "LOW", "OWE", "OWL", "ROE", "ROW", "WOE"],
+      "bonusWords": ["FOWL", "ROWEL", "LWEI"]
+    },
+    {
+      "id": 16,
+      "difficulty": "EXPERT",
+      "letters": ["S", "P", "L", "A", "S", "H"],
+      "words": ["SPLASH", "PLASH", "SLASH", "LAPS", "LASS", "ALPS", "PALS", "SASH", "ASH", "HAS", "LAP", "PAL", "SAP", "SPA", "ALP"],
+      "bonusWords": ["HASP", "SPALL"]
+    },
+    {
+      "id": 17,
+      "difficulty": "EXPERT",
+      "letters": ["T", "H", "U", "N", "D", "E", "R"],
+      "words": ["THUNDER", "HUNTER", "TURNED", "UNDER", "TREND", "REND", "RUNE", "TUNE", "HERD", "HURT", "HUNT", "RUNT", "DUNE", "NUDE", "DENT", "RENT", "TERN", "DEN", "END", "HER", "HUN", "NUT", "RUN", "TEN", "THE", "URN"],
+      "bonusWords": ["TRUED", "DUNTH"]
+    },
+    {
+      "id": 18,
+      "difficulty": "EXPERT",
+      "letters": ["S", "C", "R", "A", "B", "L", "E"],
+      "words": ["SCRABBLE", "CABLES", "BLARES", "CABERS", "SABLE", "CABER", "BRACE", "LACES", "ACRES", "BEARS", "LASER", "BLARE", "LACE", "RACE", "BARE", "LACE", "CARE", "BEAR", "SCAR", "CABS", "LABS", "ARCS", "ARC", "BAR", "CAR", "EAR", "LAB", "LEA"],
+      "bonusWords": ["CARBS", "BLEAR"]
+    },
+    {
+      "id": 19,
+      "difficulty": "EXPERT",
+      "letters": ["M", "Y", "S", "T", "E", "R", "Y"],
+      "words": ["MYSTERY", "STYRENE", "SMEARY", "STEYR", "MYRTLE", "TERMS", "STERN", "TYERS", "TYRES", "RYES", "EYES", "STYE", "METS", "TERM", "REST", "STEM", "RYES", "MET", "RYE", "SET", "YET", "TRY", "REM"],
+      "bonusWords": ["EYRES", "RYEST"]
+    },
+    {
+      "id": 20,
+      "difficulty": "EXPERT",
+      "letters": ["A", "M", "A", "Z", "I", "N", "G"],
+      "words": ["AMAZING", "MANIA", "AMINO", "IMAGE", "MANIA", "MANGA", "MINI", "MAIN", "MANI", "GAIN", "ZING", "NAGA", "MAGI", "AMIN", "NAIM", "MAN", "GAN", "AIM", "ZAG", "NAG", "GIN", "MIG"],
+      "bonusWords": ["AMIGA", "IMAGO"]
+    }
+  ]
+}
