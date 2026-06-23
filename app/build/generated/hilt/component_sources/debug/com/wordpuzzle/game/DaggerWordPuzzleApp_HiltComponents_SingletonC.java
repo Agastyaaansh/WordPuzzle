@@ -406,20 +406,20 @@ public final class DaggerWordPuzzleApp_HiltComponents_SingletonC {
 
     @IdentifierNameString
     private static final class LazyClassKeyProvider {
-      static String com_wordpuzzle_game_presentation_home_HomeViewModel = "com.wordpuzzle.game.presentation.home.HomeViewModel";
-
       static String com_wordpuzzle_game_presentation_levelselect_LevelSelectViewModel = "com.wordpuzzle.game.presentation.levelselect.LevelSelectViewModel";
 
       static String com_wordpuzzle_game_presentation_gameplay_GameplayViewModel = "com.wordpuzzle.game.presentation.gameplay.GameplayViewModel";
 
-      @KeepFieldType
-      HomeViewModel com_wordpuzzle_game_presentation_home_HomeViewModel2;
+      static String com_wordpuzzle_game_presentation_home_HomeViewModel = "com.wordpuzzle.game.presentation.home.HomeViewModel";
 
       @KeepFieldType
       LevelSelectViewModel com_wordpuzzle_game_presentation_levelselect_LevelSelectViewModel2;
 
       @KeepFieldType
       GameplayViewModel com_wordpuzzle_game_presentation_gameplay_GameplayViewModel2;
+
+      @KeepFieldType
+      HomeViewModel com_wordpuzzle_game_presentation_home_HomeViewModel2;
     }
   }
 
@@ -496,20 +496,20 @@ public final class DaggerWordPuzzleApp_HiltComponents_SingletonC {
 
     @IdentifierNameString
     private static final class LazyClassKeyProvider {
-      static String com_wordpuzzle_game_presentation_home_HomeViewModel = "com.wordpuzzle.game.presentation.home.HomeViewModel";
+      static String com_wordpuzzle_game_presentation_levelselect_LevelSelectViewModel = "com.wordpuzzle.game.presentation.levelselect.LevelSelectViewModel";
 
       static String com_wordpuzzle_game_presentation_gameplay_GameplayViewModel = "com.wordpuzzle.game.presentation.gameplay.GameplayViewModel";
 
-      static String com_wordpuzzle_game_presentation_levelselect_LevelSelectViewModel = "com.wordpuzzle.game.presentation.levelselect.LevelSelectViewModel";
+      static String com_wordpuzzle_game_presentation_home_HomeViewModel = "com.wordpuzzle.game.presentation.home.HomeViewModel";
 
       @KeepFieldType
-      HomeViewModel com_wordpuzzle_game_presentation_home_HomeViewModel2;
+      LevelSelectViewModel com_wordpuzzle_game_presentation_levelselect_LevelSelectViewModel2;
 
       @KeepFieldType
       GameplayViewModel com_wordpuzzle_game_presentation_gameplay_GameplayViewModel2;
 
       @KeepFieldType
-      LevelSelectViewModel com_wordpuzzle_game_presentation_levelselect_LevelSelectViewModel2;
+      HomeViewModel com_wordpuzzle_game_presentation_home_HomeViewModel2;
     }
 
     private static final class SwitchingProvider<T> implements Provider<T> {

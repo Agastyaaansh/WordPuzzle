@@ -1,17 +1,17 @@
-#Fri Jun 19 10:51:21 IST 2026
-base.0=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
-base.1=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
-base.10=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/7/classes.dex
-base.11=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/8/classes.dex
-base.12=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeExtDexDebug/classes2.dex
-base.2=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/10/classes.dex
-base.3=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/12/classes.dex
-base.4=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/13/classes.dex
-base.5=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/15/classes.dex
-base.6=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/3/classes.dex
-base.7=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/4/classes.dex
-base.8=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/5/classes.dex
-base.9=/home/agastya/Downloads/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/6/classes.dex
+#Tue Jun 23 10:29:32 IST 2026
+base.0=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
+base.1=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+base.10=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/7/classes.dex
+base.11=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/8/classes.dex
+base.12=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeExtDexDebug/classes2.dex
+base.2=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/10/classes.dex
+base.3=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/12/classes.dex
+base.4=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/13/classes.dex
+base.5=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/15/classes.dex
+base.6=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/3/classes.dex
+base.7=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/4/classes.dex
+base.8=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/5/classes.dex
+base.9=/home/agastya/Downloads/Personal/imp/personal/do/not/open/ok/WordscapesGame/app/build/intermediates/dex/debug/mergeProjectDexDebug/6/classes.dex
 path.0=classes.dex
 path.1=0/classes.dex
 path.10=7/classes.dex
